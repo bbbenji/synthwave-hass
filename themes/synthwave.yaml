@@ -298,10 +298,7 @@ synthwave:
 
   # Bubble Card variables
   # https://github.com/Clooos/Bubble-Card
-  bubble-border-radius: var(--ha-card-border-radius)
-  bubble-main-background-color: var(--primary-background-color)
   bubble-accent-color: var(--accent-color)
-  bubble-icon-color: var(--state-icon-color)
   ## Cover (as in window blinds) cards
   bubble-cover-icon-background-color: var(--outline-color)
   ### Hide background to look more like vanilla Home Assistant cards.
